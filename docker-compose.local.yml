@@ -1,0 +1,22 @@
+services:
+  init:
+    environment:
+      COMPOSER_ON_START: "false"
+      AUTO_INIT_ONCE: "true"
+      AUTO_MIGRATE: "true"
+  app:
+    environment:
+      COMPOSER_ON_START: "false"
+      AUTO_MIGRATE: "true"
+  queue:
+    environment:
+      COMPOSER_ON_START: "false"
+      AUTO_MIGRATE: "false"
+  scheduler:
+    environment:
+      COMPOSER_ON_START: "false"
+      AUTO_MIGRATE: "false"
+  reverb:
+    environment:
+      COMPOSER_ON_START: "false"
+      AUTO_MIGRATE: "false"
